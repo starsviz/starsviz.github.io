@@ -6032,5 +6032,37 @@
   "result": "L",
   "final": "EDM 3, SEA 2",
   "emailed": true
+ },
+ {
+  "id": 2026020428,
+  "date": "2026-11-29",
+  "start": "2026-11-29T19:00:00Z",
+  "away": "MIN",
+  "home": "CHI",
+  "away_prev": 66.68,
+  "home_prev": 61.27,
+  "pick": "MIN",
+  "line": -250,
+  "source": "DraftKings at pick time (11:00 AM CT)",
+  "fits": true,
+  "result": null,
+  "final": null,
+  "emailed": true
+ },
+ {
+  "id": 2026020429,
+  "date": "2026-11-29",
+  "start": "2026-11-29T22:00:00Z",
+  "away": "VAN",
+  "home": "BOS",
+  "away_prev": 55.62,
+  "home_prev": 64.87,
+  "pick": "BOS",
+  "line": -298,
+  "source": "DraftKings at pick time (11:00 AM CT)",
+  "fits": true,
+  "result": null,
+  "final": null,
+  "emailed": true
  }
 ]
