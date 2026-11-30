@@ -6045,8 +6045,8 @@
   "line": -250,
   "source": "DraftKings at pick time (11:00 AM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "MIN 2, CHI 3",
   "emailed": true
  },
  {
@@ -6061,8 +6061,8 @@
   "line": -298,
   "source": "DraftKings at pick time (11:00 AM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "VAN 3, BOS 4",
   "emailed": true
  }
 ]
