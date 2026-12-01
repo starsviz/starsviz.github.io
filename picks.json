@@ -6077,8 +6077,8 @@
   "line": 120,
   "source": "DraftKings at pick time (10:00 AM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "OTT 3, NSH 2",
   "emailed": false
  },
  {
@@ -6093,8 +6093,8 @@
   "line": -205,
   "source": "DraftKings at pick time (10:00 AM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CAR 5, NYR 0",
   "emailed": true
  },
  {
@@ -6109,8 +6109,8 @@
   "line": -115,
   "source": "DraftKings at pick time (10:00 AM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "CBJ 5, PIT 3",
   "emailed": true
  },
  {
@@ -6125,8 +6125,8 @@
   "line": 114,
   "source": "DraftKings at pick time (10:00 AM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "PHI 2, TOR 3",
   "emailed": false
  },
  {
@@ -6141,8 +6141,8 @@
   "line": 230,
   "source": "DraftKings at pick time (10:00 AM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CHI 3, WPG 2",
   "emailed": false
  },
  {
@@ -6157,8 +6157,8 @@
   "line": -110,
   "source": "DraftKings at pick time (10:00 AM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "MTL 0, UTA 1",
   "emailed": true
  }
 ]
