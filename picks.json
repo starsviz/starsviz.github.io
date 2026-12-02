@@ -6304,5 +6304,53 @@
   "result": "L",
   "final": "VGK 3, LAK 4",
   "emailed": false
+ },
+ {
+  "id": 2026020445,
+  "date": "2026-12-02",
+  "start": "2026-12-03T00:30:00Z",
+  "away": "TBL",
+  "home": "MTL",
+  "away_prev": 78.76,
+  "home_prev": 74.63,
+  "pick": "TBL",
+  "line": null,
+  "source": "no line at pick time",
+  "fits": false,
+  "result": null,
+  "final": null,
+  "emailed": false
+ },
+ {
+  "id": 2026020446,
+  "date": "2026-12-02",
+  "start": "2026-12-03T01:00:00Z",
+  "away": "PIT",
+  "home": "STL",
+  "away_prev": 71.65,
+  "home_prev": 49.55,
+  "pick": "PIT",
+  "line": null,
+  "source": "no line at pick time",
+  "fits": false,
+  "result": null,
+  "final": null,
+  "emailed": false
+ },
+ {
+  "id": 2026020447,
+  "date": "2026-12-02",
+  "start": "2026-12-03T02:30:00Z",
+  "away": "WPG",
+  "home": "UTA",
+  "away_prev": 74.93,
+  "home_prev": 65.37,
+  "pick": "WPG",
+  "line": null,
+  "source": "no line at pick time",
+  "fits": false,
+  "result": null,
+  "final": null,
+  "emailed": false
  }
 ]
