@@ -6317,8 +6317,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "TBL 2, MTL 1",
   "emailed": false
  },
  {
@@ -6333,8 +6333,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "PIT 3, STL 2",
   "emailed": false
  },
  {
@@ -6349,8 +6349,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "WPG 5, UTA 6",
   "emailed": false
  }
 ]

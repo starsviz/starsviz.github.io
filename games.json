@@ -4882,5 +4882,38 @@
   "home_goals": 4,
   "away_ts": 70.39,
   "home_ts": 69.61
+ },
+ {
+  "id": 2026020445,
+  "date": "2026-12-02",
+  "start": "2026-12-03T00:30:00Z",
+  "away": "TBL",
+  "home": "MTL",
+  "away_goals": 2,
+  "home_goals": 1,
+  "away_ts": 76.21,
+  "home_ts": 63.79
+ },
+ {
+  "id": 2026020446,
+  "date": "2026-12-02",
+  "start": "2026-12-03T01:00:00Z",
+  "away": "PIT",
+  "home": "STL",
+  "away_goals": 3,
+  "home_goals": 2,
+  "away_ts": 71.23,
+  "home_ts": 68.77
+ },
+ {
+  "id": 2026020447,
+  "date": "2026-12-02",
+  "start": "2026-12-03T02:30:00Z",
+  "away": "WPG",
+  "home": "UTA",
+  "away_goals": 5,
+  "home_goals": 6,
+  "away_ts": 62.85,
+  "home_ts": 77.15
  }
 ]
