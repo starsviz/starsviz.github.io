@@ -6365,8 +6365,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "FLA 2, TOR 1",
   "emailed": false
  },
  {
@@ -6381,8 +6381,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "NJD 5, OTT 1",
   "emailed": false
  },
  {
@@ -6397,8 +6397,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "COL 4, DET 0",
   "emailed": false
  },
  {
@@ -6413,8 +6413,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "SJS 3, NYR 10",
   "emailed": false
  },
  {
@@ -6429,8 +6429,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "CBJ 3, CAR 2",
   "emailed": false
  },
  {
@@ -6445,8 +6445,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "NYI 3, PHI 2",
   "emailed": false
  },
  {
@@ -6461,8 +6461,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "CHI 0, NSH 6",
   "emailed": false
  },
  {
@@ -6477,8 +6477,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "BUF 4, CGY 0",
   "emailed": false
  },
  {
@@ -6493,8 +6493,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "WSH 2, EDM 4",
   "emailed": false
  },
  {
@@ -6509,8 +6509,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "DAL 3, SEA 4",
   "emailed": false
  },
  {
@@ -6525,8 +6525,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "UTA 1, VGK 6",
   "emailed": false
  },
  {
@@ -6541,8 +6541,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "MIN 5, LAK 3",
   "emailed": false
  }
 ]
