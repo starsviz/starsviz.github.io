@@ -780,5 +780,22 @@
    "all_units": 23.28
   },
   "emailed": true
+ },
+ {
+  "date": "2026-12-06",
+  "rule": {
+   "lo": -395,
+   "hi": 110,
+   "dlo": 0.57,
+   "dhi": 20.32,
+   "venue": "either",
+   "bets": 196,
+   "wins": 137,
+   "units": 52.48,
+   "all_bets": 303,
+   "all_wins": 179,
+   "all_units": 24.96
+  },
+  "emailed": false
  }
 ]
