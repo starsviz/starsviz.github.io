@@ -6909,8 +6909,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "COL 2, NYI 1",
   "emailed": false
  },
  {
@@ -6925,8 +6925,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CBJ 3, TBL 2",
   "emailed": false
  },
  {
@@ -6941,8 +6941,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "NJD 9, NYR 2",
   "emailed": false
  },
  {
@@ -6957,8 +6957,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "WSH 4, VAN 2",
   "emailed": false
  }
 ]

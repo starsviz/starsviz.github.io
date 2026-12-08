@@ -5289,5 +5289,49 @@
   "home_goals": 5,
   "away_ts": 74.5,
   "home_ts": 65.5
+ },
+ {
+  "id": 2026020482,
+  "date": "2026-12-07",
+  "start": "2026-12-07T18:00:00Z",
+  "away": "COL",
+  "home": "NYI",
+  "away_goals": 2,
+  "home_goals": 1,
+  "away_ts": 73.58,
+  "home_ts": 66.42
+ },
+ {
+  "id": 2026020483,
+  "date": "2026-12-07",
+  "start": "2026-12-08T00:00:00Z",
+  "away": "CBJ",
+  "home": "TBL",
+  "away_goals": 3,
+  "home_goals": 2,
+  "away_ts": 64.3,
+  "home_ts": 75.7
+ },
+ {
+  "id": 2026020484,
+  "date": "2026-12-07",
+  "start": "2026-12-08T00:00:00Z",
+  "away": "NJD",
+  "home": "NYR",
+  "away_goals": 9,
+  "home_goals": 2,
+  "away_ts": 98.86,
+  "home_ts": 41.14
+ },
+ {
+  "id": 2026020485,
+  "date": "2026-12-07",
+  "start": "2026-12-08T02:00:00Z",
+  "away": "WSH",
+  "home": "VAN",
+  "away_goals": 4,
+  "home_goals": 2,
+  "away_ts": 77.92,
+  "home_ts": 62.08
  }
 ]
