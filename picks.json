@@ -6973,8 +6973,8 @@
   "line": -112,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "VGK 5, MTL 3",
   "emailed": true
  },
  {
@@ -6989,8 +6989,8 @@
   "line": 160,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "ANA 1, OTT 6",
   "emailed": false
  },
  {
@@ -7005,8 +7005,8 @@
   "line": 120,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "BOS 3, FLA 7",
   "emailed": false
  },
  {
@@ -7021,8 +7021,8 @@
   "line": -440,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "NYR 0, CAR 6",
   "emailed": false
  },
  {
@@ -7037,8 +7037,8 @@
   "line": 110,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "PHI 3, WPG 4",
   "emailed": true
  },
  {
@@ -7053,8 +7053,8 @@
   "line": -218,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CHI 3, PIT 5",
   "emailed": true
  },
  {
@@ -7069,8 +7069,8 @@
   "line": -115,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "COL 2, STL 5",
   "emailed": true
  },
  {
@@ -7085,8 +7085,8 @@
   "line": -148,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "NSH 5, CGY 6",
   "emailed": false
  },
  {
@@ -7101,8 +7101,8 @@
   "line": 136,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "EDM 5, MIN 1",
   "emailed": false
  },
  {
@@ -7117,8 +7117,8 @@
   "line": -135,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": true,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "SEA 4, SJS 5",
   "emailed": true
  }
 ]

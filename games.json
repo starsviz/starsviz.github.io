@@ -5333,5 +5333,115 @@
   "home_goals": 2,
   "away_ts": 77.92,
   "home_ts": 62.08
+ },
+ {
+  "id": 2026020486,
+  "date": "2026-12-08",
+  "start": "2026-12-09T00:00:00Z",
+  "away": "VGK",
+  "home": "MTL",
+  "away_goals": 5,
+  "home_goals": 3,
+  "away_ts": 64.72,
+  "home_ts": 75.28
+ },
+ {
+  "id": 2026020487,
+  "date": "2026-12-08",
+  "start": "2026-12-09T00:00:00Z",
+  "away": "ANA",
+  "home": "OTT",
+  "away_goals": 1,
+  "home_goals": 6,
+  "away_ts": 52.06,
+  "home_ts": 87.94
+ },
+ {
+  "id": 2026020488,
+  "date": "2026-12-08",
+  "start": "2026-12-09T00:00:00Z",
+  "away": "BOS",
+  "home": "FLA",
+  "away_goals": 3,
+  "home_goals": 7,
+  "away_ts": 52.71,
+  "home_ts": 87.29
+ },
+ {
+  "id": 2026020490,
+  "date": "2026-12-08",
+  "start": "2026-12-09T00:00:00Z",
+  "away": "NYR",
+  "home": "CAR",
+  "away_goals": 0,
+  "home_goals": 6,
+  "away_ts": 31.93,
+  "home_ts": 100.0
+ },
+ {
+  "id": 2026020492,
+  "date": "2026-12-08",
+  "start": "2026-12-09T00:00:00Z",
+  "away": "PHI",
+  "home": "WPG",
+  "away_goals": 3,
+  "home_goals": 4,
+  "away_ts": 79.55,
+  "home_ts": 60.45
+ },
+ {
+  "id": 2026020489,
+  "date": "2026-12-08",
+  "start": "2026-12-09T00:30:00Z",
+  "away": "CHI",
+  "home": "PIT",
+  "away_goals": 3,
+  "home_goals": 5,
+  "away_ts": 67.43,
+  "home_ts": 72.57
+ },
+ {
+  "id": 2026020491,
+  "date": "2026-12-08",
+  "start": "2026-12-09T01:00:00Z",
+  "away": "COL",
+  "home": "STL",
+  "away_goals": 2,
+  "home_goals": 5,
+  "away_ts": 82.72,
+  "home_ts": 57.28
+ },
+ {
+  "id": 2026020493,
+  "date": "2026-12-08",
+  "start": "2026-12-09T01:00:00Z",
+  "away": "NSH",
+  "home": "CGY",
+  "away_goals": 5,
+  "home_goals": 6,
+  "away_ts": 69.1,
+  "home_ts": 70.9
+ },
+ {
+  "id": 2026020494,
+  "date": "2026-12-08",
+  "start": "2026-12-09T01:00:00Z",
+  "away": "EDM",
+  "home": "MIN",
+  "away_goals": 5,
+  "home_goals": 1,
+  "away_ts": 83.83,
+  "home_ts": 56.17
+ },
+ {
+  "id": 2026020495,
+  "date": "2026-12-08",
+  "start": "2026-12-09T03:00:00Z",
+  "away": "SEA",
+  "home": "SJS",
+  "away_goals": 4,
+  "home_goals": 5,
+  "away_ts": 56.29,
+  "home_ts": 83.71
  }
 ]
