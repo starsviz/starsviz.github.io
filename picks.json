@@ -7120,5 +7120,53 @@
   "result": "W",
   "final": "SEA 4, SJS 5",
   "emailed": true
+ },
+ {
+  "id": 2026020496,
+  "date": "2026-12-09",
+  "start": "2026-12-10T00:00:00Z",
+  "away": "DET",
+  "home": "NJD",
+  "away_prev": 70.28,
+  "home_prev": 98.86,
+  "pick": "NJD",
+  "line": -198,
+  "source": "DraftKings at pick time (4:00 PM CT)",
+  "fits": false,
+  "result": null,
+  "final": null,
+  "emailed": false
+ },
+ {
+  "id": 2026020497,
+  "date": "2026-12-09",
+  "start": "2026-12-10T00:30:00Z",
+  "away": "TOR",
+  "home": "DAL",
+  "away_prev": 61.85,
+  "home_prev": 88.65,
+  "pick": "DAL",
+  "line": -185,
+  "source": "DraftKings at pick time (4:00 PM CT)",
+  "fits": false,
+  "result": null,
+  "final": null,
+  "emailed": false
+ },
+ {
+  "id": 2026020498,
+  "date": "2026-12-09",
+  "start": "2026-12-10T02:30:00Z",
+  "away": "SJS",
+  "home": "LAK",
+  "away_prev": 83.71,
+  "home_prev": 80.97,
+  "pick": "SJS",
+  "line": 180,
+  "source": "DraftKings at pick time (4:00 PM CT)",
+  "fits": false,
+  "result": null,
+  "final": null,
+  "emailed": false
  }
 ]
