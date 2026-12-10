@@ -5443,5 +5443,38 @@
   "home_goals": 5,
   "away_ts": 56.29,
   "home_ts": 83.71
+ },
+ {
+  "id": 2026020496,
+  "date": "2026-12-09",
+  "start": "2026-12-10T00:00:00Z",
+  "away": "DET",
+  "home": "NJD",
+  "away_goals": 1,
+  "home_goals": 7,
+  "away_ts": 52.16,
+  "home_ts": 87.84
+ },
+ {
+  "id": 2026020497,
+  "date": "2026-12-09",
+  "start": "2026-12-10T00:30:00Z",
+  "away": "TOR",
+  "home": "DAL",
+  "away_goals": 0,
+  "home_goals": 3,
+  "away_ts": 66.43,
+  "home_ts": 73.57
+ },
+ {
+  "id": 2026020498,
+  "date": "2026-12-09",
+  "start": "2026-12-10T02:30:00Z",
+  "away": "SJS",
+  "home": "LAK",
+  "away_goals": 3,
+  "home_goals": 6,
+  "away_ts": 59.51,
+  "home_ts": 80.49
  }
 ]

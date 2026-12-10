@@ -7133,8 +7133,8 @@
   "line": -198,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "DET 1, NJD 7",
   "emailed": false
  },
  {
@@ -7149,8 +7149,8 @@
   "line": -185,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "TOR 0, DAL 3",
   "emailed": false
  },
  {
@@ -7165,8 +7165,8 @@
   "line": 180,
   "source": "DraftKings at pick time (4:00 PM CT)",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "SJS 3, LAK 6",
   "emailed": false
  }
 ]
