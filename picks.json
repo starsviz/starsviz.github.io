@@ -7357,8 +7357,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "NYR 5, DET 4",
   "emailed": false
  },
  {
@@ -7373,8 +7373,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CGY 0, PHI 4",
   "emailed": false
  },
  {
@@ -7389,8 +7389,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "NYI 2, CAR 3",
   "emailed": false
  },
  {
@@ -7405,8 +7405,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "LAK 2, SJS 5",
   "emailed": false
  }
 ]
