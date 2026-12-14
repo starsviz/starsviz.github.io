@@ -7629,8 +7629,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "BOS 1, CAR 4",
   "emailed": false
  },
  {
@@ -7645,8 +7645,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CBJ 1, NYR 2",
   "emailed": false
  },
  {
@@ -7661,8 +7661,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "ANA 4, TOR 3",
   "emailed": false
  },
  {
@@ -7677,8 +7677,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "TBL 7, STL 2",
   "emailed": false
  }
 ]
