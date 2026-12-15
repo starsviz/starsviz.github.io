@@ -7693,8 +7693,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "BUF 4, OTT 3",
   "emailed": false
  },
  {
@@ -7709,8 +7709,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "FLA 3, PHI 4",
   "emailed": false
  },
  {
@@ -7725,8 +7725,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "EDM 1, MTL 4",
   "emailed": false
  },
  {
@@ -7741,8 +7741,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "UTA 3, COL 2",
   "emailed": false
  },
  {
@@ -7757,8 +7757,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "VAN 2, SJS 5",
   "emailed": false
  }
 ]
