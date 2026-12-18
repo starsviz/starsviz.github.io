@@ -8013,8 +8013,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "STL 5, BOS 3",
   "emailed": false
  },
  {
@@ -8029,8 +8029,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CGY 3, TBL 4",
   "emailed": false
  },
  {
@@ -8045,8 +8045,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "LAK 3, PIT 2",
   "emailed": false
  },
  {
@@ -8061,8 +8061,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "DET 4, WSH 1",
   "emailed": false
  },
  {
@@ -8077,8 +8077,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "SEA 3, CBJ 4",
   "emailed": false
  },
  {
@@ -8093,8 +8093,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "TOR 1, NJD 2",
   "emailed": false
  },
  {
@@ -8109,8 +8109,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "DAL 1, EDM 5",
   "emailed": false
  },
  {
@@ -8125,8 +8125,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "CAR 0, UTA 1",
   "emailed": false
  }
 ]
