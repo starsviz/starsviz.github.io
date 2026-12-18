@@ -86,17 +86,32 @@ def url_game(game_id: int, part: str) -> str:
     return f"{WEB}/gamecenter/{game_id}/{part}"  # boxscore | play-by-play | right-rail
 
 
-def url_team_report(report: str, team_id: int, season: int) -> str:
-    exp = f"teamId={team_id} and seasonId={season} and gameTypeId=2"
-    return (f"{STATS}/team/{report}?isAggregate=false&isGame=true&start=0&limit=100"
-            f"&cayenneExp={quote(exp)}")
+# The stats reports only answer queries shaped like the ones nhl.com/stats itself sends (since Dec 2026; anything
+# else is a 400 "Unsupported request (TEAM|SEASON|SORT|PAGINATION|...)"): filter by franchise, not team, in the
+# order franchiseId, gameTypeId, seasonId<=, seasonId>=; an explicit sort; and pages of at most 100 rows.
+REPORT_PAGE = 100
 
 
-def url_skater_report(report: str, team_id: int, season: int, by_game: bool = True, start: int = 0) -> str:
-    """One row per skater per game (by_game) or per skater for the season. limit=-1 asks for every row."""
-    exp = f"teamId={team_id} and seasonId={season} and gameTypeId=2"
-    return (f"{STATS}/skater/{report}?isAggregate=false&isGame={'true' if by_game else 'false'}"
-            f"&start={start}&limit=-1&cayenneExp={quote(exp)}")
+def _report_url(kind: str, report: str, franchise_id: int, season: int, by_game: bool, sort: list, start: int) -> str:
+    exp = f"franchiseId={franchise_id} and gameTypeId=2 and seasonId<={season} and seasonId>={season}"
+    order = json.dumps([{"property": p, "direction": "ASC"} for p in sort], separators=(",", ":"))
+    return (f"{STATS}/{kind}/{report}?isAggregate=false&isGame={'true' if by_game else 'false'}"
+            f"&sort={quote(order)}&start={start}&limit={REPORT_PAGE}&cayenneExp={quote(exp)}")
+
+
+def url_team_report(report: str, franchise_id: int, season: int, start: int = 0) -> str:
+    """One row per game for the team."""
+    return _report_url("team", report, franchise_id, season, True, ["gameId", "teamId"], start)
+
+
+def url_skater_report(report: str, franchise_id: int, season: int, by_game: bool = True, start: int = 0) -> str:
+    """One row per skater per game (by_game) or per skater for the season."""
+    return _report_url("skater", report, franchise_id, season, by_game,
+                       ["gameId", "playerId"] if by_game else ["playerId"], start)
+
+
+def url_teams() -> str:
+    return f"{STATS}/team"
 
 
 class Api:
@@ -158,6 +173,24 @@ def season_label(season: int | str) -> str:
 def completed(games, types=(2, 3)):
     out = [g for g in games if g.get("gameType") in types and g.get("gameState") in FINAL_STATES]
     return sorted(out, key=lambda g: g.get("startTimeUTC", g.get("gameDate", "")))
+
+
+def franchise_id(api: "Api", team_id: int) -> int:
+    """The stats reports filter by franchise, not team (Dallas: team 25, franchise 15)."""
+    for t in api.get(url_teams()).get("data", []):
+        if t.get("id") == team_id and t.get("franchiseId"):
+            return t["franchiseId"]
+    raise SystemExit(f"Couldn't find the franchise for team {team_id}")
+
+
+def report_rows(api: "Api", make_url) -> list[dict]:
+    """Every row of a stats report, a page at a time (make_url(start) -> url)."""
+    out: list[dict] = []
+    while True:
+        d = api.get(make_url(len(out)))
+        out += d.get("data", [])
+        if not d.get("data") or len(out) >= d.get("total", 0):
+            return out
 
 
 def team_id_from_schedule(sched: dict, team: str) -> int:
@@ -715,8 +748,9 @@ def load_trend(api: Api, team: str, season: str) -> tuple[list[dict], int, int]:
     team_name = txt(side.get("commonName"), team)
 
     reports = {}
+    fid = franchise_id(api, team_id)
     for rep in ("summary", "powerplay", "penaltykill", "percentages"):
-        for row in api.get(url_team_report(rep, team_id, season_id)).get("data", []):
+        for row in report_rows(api, lambda start: url_team_report(rep, fid, season_id, start)):
             reports.setdefault(row["gameId"], {}).update(row)
 
     rows = []
@@ -742,18 +776,15 @@ def load_trend(api: Api, team: str, season: str) -> tuple[list[dict], int, int]:
 
 
 def load_skater_reports(api: Api, team_id: int, season_id: int) -> tuple[dict, dict]:
-    """What the gamecenter feeds don't carry, from the NHL's stats reports (one request per report for the
-    whole season). Returns ({(gameId, playerId): row}, {playerId: season row}).
+    """What the gamecenter feeds don't carry, from the NHL's stats reports (each report for the
+    whole season, paged). Returns ({(gameId, playerId): row}, {playerId: season row}).
       per game:  satFor / satAgainst (5-on-5 shot attempts while he was on the ice), evTimeOnIce / ppTimeOnIce / shTimeOnIce
       season:    satRelative, zoneStartPct5v5, shootingPct5v5, skaterSavePct5v5
     A game the NHL hasn't added to its reports yet simply has no rows; the page shows a dash for it."""
+    fid = franchise_id(api, team_id)
+
     def rows(report, by_game):
-        out = []
-        while True:
-            d = api.get(url_skater_report(report, team_id, season_id, by_game, start=len(out)))
-            out += d.get("data", [])
-            if not d.get("data") or len(out) >= d.get("total", 0):
-                return out
+        return report_rows(api, lambda start: url_skater_report(report, fid, season_id, by_game, start))
 
     by_game: dict = {}
     for report in ("summaryshooting", "timeonice"):

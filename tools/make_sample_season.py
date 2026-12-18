@@ -355,12 +355,13 @@ for n in range(1, 83):
         d = dt.date(2026, 2, 25)
 
 put(sv.url_schedule("DAL", str(SEASON)), {"previousSeason": 20242025, "currentSeason": SEASON, "nextSeason": 20262027, "games": games})
+put(sv.url_teams(), {"data": [{"id": 25, "franchiseId": 15, "triCode": "DAL"}], "total": 1})
 for rep, rows in reports.items():
     random.shuffle(rows)
-    put(sv.url_team_report(rep, 25, SEASON), {"data": rows, "total": len(rows)})
+    put(sv.url_team_report(rep, 15, SEASON), {"data": rows, "total": len(rows)})
 for rep, rows in SKATER_ROWS.items():
-    put(sv.url_skater_report(rep, 25, SEASON), {"data": rows, "total": len(rows)})
-put(sv.url_skater_report("percentages", 25, SEASON, by_game=False), {"total": len(stars), "data": [
+    put(sv.url_skater_report(rep, 15, SEASON), {"data": rows, "total": len(rows)})
+put(sv.url_skater_report("percentages", 15, SEASON, by_game=False), {"total": len(stars), "data": [
     dict(playerId=p["id"], satRelative=round(rng.gauss(0, 0.03), 3), zoneStartPct5v5=round(rng.uniform(0.38, 0.62), 3),
          shootingPct5v5=round(rng.uniform(0.07, 0.12), 3), skaterSavePct5v5=round(rng.uniform(0.895, 0.93), 3)) for p in stars]})
 put(sv.url_schedule("DAL"), {"previousSeason": SEASON, "currentSeason": 20262027, "nextSeason": 20272028, "games": []})

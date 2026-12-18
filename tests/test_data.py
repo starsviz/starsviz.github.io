@@ -141,10 +141,12 @@ def test_penalties_and_faceoffs_per_player():
 
 
 def test_skater_reports_page_through_and_merge():
-    """The stats reports are asked for in one request; if the NHL ever caps the page size, keep asking."""
+    """The stats reports come a page at a time, filtered by franchise (Dallas: team 25 = franchise 15)."""
     class FakeApi:
         def __init__(self): self.urls = []
         def get(self, url):
+            if url == sv.url_teams():
+                return {"data": [{"id": 24, "franchiseId": 3}, {"id": 25, "franchiseId": 15}]}
             self.urls.append(url)
             start = int(url.split("start=")[1].split("&")[0])
             if "isGame=false" in url:
@@ -158,7 +160,18 @@ def test_skater_reports_page_through_and_merge():
     assert by_game[(1, 7)] == {"gameId": 1, "playerId": 7, "satFor": 10, "satAgainst": 8, "evTimeOnIce": 600}
     assert by_game[(2, 7)]["satAgainst"] == 9 and by_game[(2, 7)]["evTimeOnIce"] == 700
     assert season[7]["satRelative"] == .02
-    assert len(api.urls) == 5 and all("teamId%3D25" in u and "limit=-1" in u for u in api.urls)
+    assert len(api.urls) == 5 and all("franchiseId%3D15" in u and f"limit={sv.REPORT_PAGE}" in u for u in api.urls)
+
+
+def test_report_urls_have_the_shape_the_nhl_accepts():
+    """Since Dec 2026 the stats API answers only queries shaped like nhl.com/stats's own (else a 400):
+    franchise filter, filters in this order, a season range, an explicit sort, at most 100 rows a page."""
+    from urllib.parse import parse_qs, urlsplit
+    for url in (sv.url_skater_report("summaryshooting", 15, 20262027), sv.url_skater_report("percentages", 15, 20262027, by_game=False),
+                sv.url_team_report("summary", 15, 20262027, start=100)):
+        q = {k: v[0] for k, v in parse_qs(urlsplit(url).query).items()}
+        assert q["cayenneExp"] == "franchiseId=15 and gameTypeId=2 and seasonId<=20262027 and seasonId>=20262027"
+        assert json.loads(q["sort"]) and int(q["limit"]) <= 100
 
 
 def test_players_have_names(sample_data):
