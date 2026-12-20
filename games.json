@@ -6224,5 +6224,104 @@
   "home_goals": 2,
   "away_ts": 68.23,
   "home_ts": 71.77
+ },
+ {
+  "id": 2026020567,
+  "date": "2026-12-19",
+  "start": "2026-12-19T17:00:00Z",
+  "away": "BOS",
+  "home": "NJD",
+  "away_goals": 2,
+  "home_goals": 5,
+  "away_ts": 60.24,
+  "home_ts": 79.76
+ },
+ {
+  "id": 2026020568,
+  "date": "2026-12-19",
+  "start": "2026-12-19T18:00:00Z",
+  "away": "CGY",
+  "home": "FLA",
+  "away_goals": 1,
+  "home_goals": 4,
+  "away_ts": 60.98,
+  "home_ts": 79.02
+ },
+ {
+  "id": 2026020569,
+  "date": "2026-12-19",
+  "start": "2026-12-19T20:30:00Z",
+  "away": "UTA",
+  "home": "EDM",
+  "away_goals": 2,
+  "home_goals": 3,
+  "away_ts": 67.34,
+  "home_ts": 72.66
+ },
+ {
+  "id": 2026020570,
+  "date": "2026-12-19",
+  "start": "2026-12-20T00:00:00Z",
+  "away": "TBL",
+  "home": "TOR",
+  "away_goals": 5,
+  "home_goals": 1,
+  "away_ts": 71.55,
+  "home_ts": 68.45
+ },
+ {
+  "id": 2026020571,
+  "date": "2026-12-19",
+  "start": "2026-12-20T00:00:00Z",
+  "away": "STL",
+  "home": "WSH",
+  "away_goals": 5,
+  "home_goals": 2,
+  "away_ts": 68.3,
+  "home_ts": 71.7
+ },
+ {
+  "id": 2026020572,
+  "date": "2026-12-19",
+  "start": "2026-12-20T00:00:00Z",
+  "away": "LAK",
+  "home": "CBJ",
+  "away_goals": 5,
+  "home_goals": 6,
+  "away_ts": 79.98,
+  "home_ts": 60.02
+ },
+ {
+  "id": 2026020573,
+  "date": "2026-12-19",
+  "start": "2026-12-20T00:00:00Z",
+  "away": "MTL",
+  "home": "MIN",
+  "away_goals": 4,
+  "home_goals": 3,
+  "away_ts": 63.18,
+  "home_ts": 76.82
+ },
+ {
+  "id": 2026020574,
+  "date": "2026-12-19",
+  "start": "2026-12-20T00:00:00Z",
+  "away": "DAL",
+  "home": "WPG",
+  "away_goals": 2,
+  "home_goals": 4,
+  "away_ts": 72.26,
+  "home_ts": 67.74
+ },
+ {
+  "id": 2026020575,
+  "date": "2026-12-19",
+  "start": "2026-12-20T03:00:00Z",
+  "away": "SJS",
+  "home": "VAN",
+  "away_goals": 2,
+  "home_goals": 1,
+  "away_ts": 80.09,
+  "home_ts": 59.91
  }
 ]
