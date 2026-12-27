@@ -8813,8 +8813,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "TBL 1, FLA 4",
   "emailed": false
  },
  {
@@ -8829,8 +8829,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "NYI 2, BOS 5",
   "emailed": false
  },
  {
@@ -8845,8 +8845,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "NJD 1, BUF 5",
   "emailed": false
  },
  {
@@ -8861,8 +8861,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "TOR 2, MTL 3",
   "emailed": false
  },
  {
@@ -8877,8 +8877,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "PIT 2, CAR 8",
   "emailed": false
  },
  {
@@ -8893,8 +8893,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "DET 1, NSH 3",
   "emailed": false
  },
  {
@@ -8909,8 +8909,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "WPG 3, MIN 2",
   "emailed": false
  },
  {
@@ -8925,8 +8925,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "CBJ 4, WSH 6",
   "emailed": false
  },
  {
@@ -8941,8 +8941,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "L",
+  "final": "VAN 1, CGY 2",
   "emailed": false
  },
  {
@@ -8957,8 +8957,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "UTA 0, LAK 4",
   "emailed": false
  },
  {
@@ -8973,8 +8973,8 @@
   "line": null,
   "source": "no line at pick time",
   "fits": false,
-  "result": null,
-  "final": null,
+  "result": "W",
+  "final": "VGK 3, SJS 4",
   "emailed": false
  }
 ]
