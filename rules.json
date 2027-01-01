@@ -1222,5 +1222,22 @@
    "all_units": 20.13
   },
   "emailed": true
+ },
+ {
+  "date": "2027-01-01",
+  "rule": {
+   "lo": -218,
+   "hi": 195,
+   "dlo": 1.03,
+   "dhi": 20.34,
+   "venue": "either",
+   "bets": 293,
+   "wins": 178,
+   "units": 47.24,
+   "all_bets": 406,
+   "all_wins": 234,
+   "all_units": 20.13
+  },
+  "emailed": false
  }
 ]
