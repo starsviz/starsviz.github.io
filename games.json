@@ -7137,5 +7137,60 @@
   "home_goals": 4,
   "away_ts": 67.09,
   "home_ts": 72.91
+ },
+ {
+  "id": 2026020650,
+  "date": "2027-01-01",
+  "start": "2027-01-01T19:00:00Z",
+  "away": "FLA",
+  "home": "NSH",
+  "away_goals": 3,
+  "home_goals": 4,
+  "away_ts": 77.36,
+  "home_ts": 62.64
+ },
+ {
+  "id": 2026020651,
+  "date": "2027-01-01",
+  "start": "2027-01-01T20:00:00Z",
+  "away": "BOS",
+  "home": "CHI",
+  "away_goals": 2,
+  "home_goals": 3,
+  "away_ts": 68.66,
+  "home_ts": 71.34
+ },
+ {
+  "id": 2026020652,
+  "date": "2027-01-01",
+  "start": "2027-01-01T21:00:00Z",
+  "away": "NJD",
+  "home": "ANA",
+  "away_goals": 1,
+  "home_goals": 3,
+  "away_ts": 76.7,
+  "home_ts": 63.3
+ },
+ {
+  "id": 2026020653,
+  "date": "2027-01-01",
+  "start": "2027-01-01T21:00:00Z",
+  "away": "PHI",
+  "home": "SJS",
+  "away_goals": 2,
+  "home_goals": 1,
+  "away_ts": 75.24,
+  "home_ts": 64.76
+ },
+ {
+  "id": 2026020654,
+  "date": "2027-01-01",
+  "start": "2027-01-01T23:00:00Z",
+  "away": "MIN",
+  "home": "PIT",
+  "away_goals": 5,
+  "home_goals": 2,
+  "away_ts": 80.2,
+  "home_ts": 59.8
  }
 ]
